@@ -1,0 +1,12 @@
+## .NET build output
+bin/
+obj/
+
+## Visual Studio
+.vs/
+*.user
+
+## SQLite local database files
+*.db
+*.db-shm
+*.db-wal
